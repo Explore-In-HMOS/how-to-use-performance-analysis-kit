@@ -1,16 +1,17 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
 
-# HowToUsePerformanceAnalysisKitCodelab
+# How To Use Performance Analysis Kit
 
 Here we can learn how to use performance analysis kit and how to learn cpu of the device 
 
 # Preview
 <div>
-  <img src="screenshots/Screenshots1.png" width="24%" >
-  <img src="screenshots/Screenshots2.png" width="24%" >
-  <img src="screenshots/Screenshots3.png" width="24%" >
-  <img src="screenshots/Screenshots4.png" width="24%" >
+  <img src="screenshots/Screenshots1.png" style= "width:24%" >
+  <img src="screenshots/Screenshots2.png" style= "width:24%" >
+  <img src="screenshots/Screenshots3.png" style= "width:24%" >
+<img src="screenshots/Screenshots4.png"   style= "width:24%" >
 </div>
+
 
 # Use Cases
 
@@ -44,4 +45,4 @@ Here we can learn how to use performance analysis kit and how to learn cpu of th
 # License
 
 **HowToUsePerformanceAnalysisKitCodelab** is distributed under the terms of the MIT License
-See the [LICENSE](../../Downloads/LICENSE) for more information.
+See the [LICENSE](./LICENSE) for more information.

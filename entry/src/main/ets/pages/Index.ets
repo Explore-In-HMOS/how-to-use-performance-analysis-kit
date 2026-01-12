@@ -4,7 +4,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 @Entry
 @Component
 struct Index {
-  @State message: string = 'Hello World';
+
   private swiperController: SwiperController = new SwiperController();
 
   addCheckRule() {
@@ -12,8 +12,7 @@ struct Index {
       // Add a rule.
       hichecker.addCheckRule(hichecker.RULE_CAUTION_PRINT_LOG);
       // Add multiple rules.
-      // hichecker.addCheckRule(
-      //     hichecker.RULE_CAUTION_PRINT_LOG | hichecker.RULE_CAUTION_TRIGGER_CRASH);
+
     } catch (err) {
       console.error(`code: ${(err as BusinessError).code}, message: ${(err as BusinessError).message}`);
     }
@@ -24,8 +23,7 @@ struct Index {
       // Remove a rule.
       hichecker.removeCheckRule(hichecker.RULE_CAUTION_PRINT_LOG);
       // Remove multiple rules.
-      // hichecker.removeCheckRule(
-      //     hichecker.RULE_CAUTION_PRINT_LOG | hichecker.RULE_CAUTION_TRIGGER_CRASH);
+
     } catch (err) {
       console.error(`code: ${(err as BusinessError).code}, message: ${(err as BusinessError).message}`);
     }
